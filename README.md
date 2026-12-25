@@ -37,6 +37,8 @@ So this setup is four files and a hook that fix those three things, in order.
 | [`commands/newsite.md`](commands/newsite.md) | `/newsite` — runs the stack chooser on demand. |
 | [`hooks/web-stack-chooser.mjs`](hooks/web-stack-chooser.mjs) | Fires the chooser automatically when a session opens in a new web project. |
 | [`settings.example.json`](settings.example.json) | The settings that matter, with my machine-specific permissions stripped out. |
+| [`SHARED-MEMORY.md`](SHARED-MEMORY.md) | One memory and one rules file across Claude Code, Codex, Antigravity and Hermes, with test results. |
+| [`shared-rules.example.md`](shared-rules.example.md) | Starting point for the shared rules file. |
 
 ---
 
